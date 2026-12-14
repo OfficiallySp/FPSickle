@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/4391e89d-c2f6-47e6-8f86-6741182c1c1d
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.11 (Pillow 13 needs 3.11+, and the pinned numpy 1.24.3 / matplotlib 3.7.2 only ship wheels up to 3.11)
 - Dependencies listed in requirements.txt
 
 ## Installation
